@@ -1,0 +1,167 @@
+<resources>
+    <!-- App & Navigation -->
+    <string name="app_name">OpenDriftCorrect</string>
+    <string name="nav_home">Home</string>
+    <string name="nav_drift_test">Drift Test</string>
+    <string name="nav_settings">Settings</string>
+    <string name="subtitle_drift_correct">v%1$s • Shizuku Stick Drift Corrector</string>
+
+    <!-- Gamepad Widget -->
+    <string name="gamepad_widget_none_desc">Connect a Bluetooth or USB-C OTG gamepad</string>
+    <string name="gamepad_btn_bluetooth">Bluetooth</string>
+    <string name="gamepad_btn_test">Test</string>
+    <string name="bluetooth_open_error">Failed to open Bluetooth settings</string>
+    <string name="gamepad_connected">Gamepad Connected</string>
+    <string name="gamepad_disconnected">No gamepad detected</string>
+
+    <!-- Shizuku Card -->
+    <string name="shizuku_title">Shizuku System Service</string>
+    <string name="shizuku_authorized">Active &amp; Authorized (ADB shell privileges)</string>
+    <string name="shizuku_unauthorized">Running - Authorization Required</string>
+    <string name="shizuku_dead">Shizuku not detected or stopped</string>
+    <string name="btn_authorize">Authorize</string>
+    <string name="btn_shizuku_help">Shizuku Help</string>
+
+    <!-- Home Screen & Service -->
+    <string name="active_calibration_title">Saved Drift Calibration</string>
+    <string name="edit_settings_action">Settings</string>
+    <string name="drift_status_calibrated">Calibrated</string>
+    <string name="drift_status_default">Default (Run Drift Test)</string>
+    <string name="home_ls_summary">LS Offset (%1$+.1f%%, %2$+.1f%%) • DZ %3$.0f%%</string>
+    <string name="home_rs_summary">RS Offset (%1$+.1f%%, %2$+.1f%%) • DZ %3$.0f%%</string>
+    <string name="home_shape_mode">Shape: %1$s • Recenter: %2$s • %3$dHz</string>
+    <string name="mode_radial">Radial</string>
+    <string name="mode_axial">Axial</string>
+    <string name="status_on">ON</string>
+    <string name="status_off">OFF</string>
+    <string name="live_preview_title">Live Drift Correction Preview</string>
+    <string name="live_raw_label">Raw: %1$+.2f, %2$+.2f</string>
+    <string name="live_corrected_label">Fixed: %1$+.2f, %2$+.2f</string>
+    <string name="btn_open_drift_test">Run Drift Test &amp; Calibration</string>
+    <string name="btn_enable_correction">ENABLE DRIFT CORRECTION</string>
+    <string name="btn_disable_correction">DISABLE DRIFT CORRECTION</string>
+    <string name="btn_disable_correction_short">Disable</string>
+    <string name="service_active_hint">Drift correction is active in the background for all games.</string>
+    <string name="shizuku_needed_hint">Authorize Shizuku above to apply background drift correction across games.</string>
+    <string name="service_started_toast">Drift correction enabled</string>
+    <string name="service_stopped_toast">Drift correction disabled</string>
+    <string name="service_shizuku_lost">Shizuku connection lost. Check the Shizuku app.</string>
+    <string name="notif_channel_name">OpenDriftCorrect Service</string>
+    <string name="notif_channel_desc">Background analog stick drift correction</string>
+    <string name="service_notif_title">OpenDriftCorrect - Correction Active</string>
+    <string name="service_notif_text">LS Deadzone %1$d%% • RS Deadzone %2$d%%</string>
+    <string name="home_check_update">Updates</string>
+    <string name="home_report_bug">Report a bug</string>
+
+    <!-- Updates -->
+    <string name="update_latest_version">You are on the latest version (v%1$s)</string>
+    <string name="update_check_failed">Failed to check for updates.</string>
+    <string name="update_available_title">Update %1$s available</string>
+    <string name="update_available_desc">Tap to view release on GitHub</string>
+    <string name="update_dialog_title">Update %1$s Available</string>
+    <string name="update_dialog_view_github">View on GitHub</string>
+    <string name="update_dialog_later">Later</string>
+    <string name="update_fallback_title">Update %1$s</string>
+
+    <!-- Drift Test & Diagnostic Screen -->
+    <string name="diagnostic_title">Drift Test &amp; Stick Diagnostic</string>
+    <string name="tab_live_preview">Live</string>
+    <string name="tab_drift">Drift Test</string>
+    <string name="tab_circularity">360° Reach</string>
+    <string name="tab_polling_rate">Polling</string>
+    <string name="stick_left">Left Stick (LS)</string>
+    <string name="stick_right">Right Stick (RS)</string>
+    <string name="stick_magnitude_label">Out: %1$d%% (%2$s, %3$s)</string>
+    <string name="stick_raw_dot_legend">Gray dot = Raw hardware • Colored dot = Corrected output</string>
+    <string name="buttons_and_triggers">Buttons &amp; Triggers</string>
+    <string name="paddles_rear_title">REAR PADDLES (ELITE / SCUF / M1-M4)</string>
+    <string name="gamepad_last_input">Last Input: %1$s</string>
+    <string name="gamepad_none_pressed">Waiting for input…</string>
+    <string name="drift_test_title">Automatic 3s Drift Test &amp; Center Calibration</string>
+    <string name="drift_test_desc">Set the controller down flat without touching the sticks. Measures resting center offset, peak drift, and residual jitter.</string>
+    <string name="drift_analyzing">Measuring resting drift… (%1$d%%)</string>
+    <string name="drift_start_btn">Run Drift Test (3 sec)</string>
+    <string name="drift_save_btn">Save Drift Correction</string>
+    <string name="drift_saved_toast">Drift correction saved!</string>
+    <string name="drift_grade_new">New / Zero Drift</string>
+    <string name="drift_grade_good">Good Condition</string>
+    <string name="drift_grade_medium">Minor Wear</string>
+    <string name="drift_grade_bad">Heavy Drift</string>
+    <string name="drift_measured">Peak drift: %1$.1f%%</string>
+    <string name="drift_center_offset">Offset: (%1$+.1f%%, %2$+.1f%%)</string>
+    <string name="drift_residual_jitter">Jitter: %1$.1f%%</string>
+    <string name="deadzone_ideal">Ideal Deadzone: %1$.0f%%</string>
+    <string name="circ_test_title">360° Outer Reach Calibration</string>
+    <string name="circ_test_desc">Slowly rotate both sticks 360° around the rim to calibrate outer deadzone so diagonals reach 100%.</string>
+    <string name="circ_start_btn">Start 360° Trace</string>
+    <string name="circ_stop_btn">Stop 360° Trace</string>
+    <string name="circ_outer_title">Max Reach Calibration (Outer Deadzone)</string>
+    <string name="circ_outer_desc">Rescales outer stick travel so diagonals reach 100% even on worn housings.</string>
+    <string name="circ_outer_ls">Max Reach LS: %1$.0f%%</string>
+    <string name="circ_outer_rs">Max Reach RS: %1$.0f%%</string>
+    <string name="circ_save_btn">Save Outer Reach</string>
+    <string name="circ_saved_toast">Outer reach saved!</string>
+    <string name="waiting_status">Waiting…</string>
+    <string name="error_and_reach">Error: %1$.1f%% (Reach: %2$.0f%%)</string>
+    <string name="polling_test_title">Polling Rate &amp; Latency Analyzer</string>
+    <string name="polling_test_desc">Real-time measurement of controller polling rate (Hz), estimated input lag, and wireless stability.</string>
+    <string name="polling_live_rate">Live Polling Rate</string>
+    <string name="polling_peak_rate">Peak Polling Rate</string>
+    <string name="polling_latency">Estimated Input Lag</string>
+    <string name="polling_jitter">Jitter / Stability</string>
+    <string name="polling_live_flow_title">Live Frequency Stream</string>
+    <string name="polling_packets_label">Packets: %1$d</string>
+    <string name="polling_axis_bt_std">125 Hz (BT)</string>
+    <string name="polling_axis_bt_pro">250 Hz (BT Pro)</string>
+    <string name="polling_axis_usb">500 Hz (USB)</string>
+    <string name="polling_max_recorded">Max recorded</string>
+    <string name="polling_avg_interval">Average interval</string>
+    <string name="polling_std_dev">Delta std dev</string>
+    <string name="polling_of_1000hz">%1$d%% of 1000Hz</string>
+    <string name="conn_quality_usb">Ultra-Fast USB (500Hz+)</string>
+    <string name="conn_quality_bt_fast">Excellent Bluetooth (250Hz)</string>
+    <string name="conn_quality_bt_std">Standard Bluetooth (125Hz)</string>
+    <string name="conn_quality_slow">High Latency (&gt;16ms)</string>
+    <string name="gamepad_move_hint">Move the sticks or press buttons…</string>
+
+    <!-- Drift Correction Settings Screen -->
+    <string name="settings_title">Drift Correction Settings</string>
+    <string name="settings_global_card">Correction Engine</string>
+    <string name="setting_center_recenter">Center Recentering</string>
+    <string name="setting_center_recenter_desc">Subtracts saved resting offset before applying deadzone so sticks recenter accurately.</string>
+    <string name="setting_deadzone_shape">Deadzone Geometry</string>
+    <string name="setting_shape_radial">Radial (Circular)</string>
+    <string name="setting_shape_radial_desc">Smooth 360° circular deadzone ideal for camera and twin-stick aim.</string>
+    <string name="setting_shape_axial">Axial (Cross)</string>
+    <string name="setting_shape_axial_desc">Independent X/Y axis deadzones to stop single-axis drift cleanly.</string>
+    <string name="setting_exclusive_grab">Exclusive Hardware Grab (Hide Raw Drift)</string>
+    <string name="setting_exclusive_grab_desc">Intercepts raw controller events via Shizuku so games only receive drift-corrected inputs.</string>
+    <string name="setting_polling_rate">Correction Update Rate</string>
+    <string name="setting_left_stick_title">Left Stick (LS) Calibration</string>
+    <string name="setting_right_stick_title">Right Stick (RS) Calibration</string>
+    <string name="setting_inner_deadzone">Inner Anti-Drift Deadzone: %1$.0f%%</string>
+    <string name="setting_outer_deadzone">Outer Max Reach: %1$.0f%%</string>
+    <string name="setting_offset_x">Center Offset X: %1$+.1f%%</string>
+    <string name="setting_offset_y">Center Offset Y: %1$+.1f%%</string>
+    <string name="setting_smoothing">Anti-Jitter Smoothing: %1$.0f%%</string>
+    <string name="setting_linearity">Response Curve Exponent: %1$.2fx</string>
+    <string name="btn_zero_offsets">Zero Center Offsets</string>
+    <string name="btn_reset_calibration">Reset All Calibration</string>
+    <string name="reset_confirm_title">Reset Drift Calibration?</string>
+    <string name="reset_confirm_msg">This resets both sticks and correction settings back to defaults.</string>
+    <string name="reset_done_toast">Calibration reset to defaults</string>
+    <string name="btn_cancel">Cancel</string>
+    <string name="btn_reset">Reset</string>
+
+    <!-- Bug Report Screen -->
+    <string name="bug_report_title">Report a bug</string>
+    <string name="bug_report_back">Back</string>
+    <string name="bug_report_note_label">What went wrong?</string>
+    <string name="bug_report_note_hint">Describe what you expected and what happened.</string>
+    <string name="bug_report_privacy_note">This report includes your device info, drift calibration settings, and recent logs. It is never sent automatically.</string>
+    <string name="bug_report_preview_label">Report preview</string>
+    <string name="bug_report_copy">Copy report</string>
+    <string name="bug_report_share">Share report</string>
+    <string name="bug_report_copied">Report copied to clipboard</string>
+    <string name="bug_report_share_failed">Could not share the report</string>
+</resources>

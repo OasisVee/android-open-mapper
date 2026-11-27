@@ -1,0 +1,8 @@
+{
+  "name": "OpenDriftCorrect",
+  "description": "Gamepad analog stick drift calibration and real-time drift correction app powered by Shizuku.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
